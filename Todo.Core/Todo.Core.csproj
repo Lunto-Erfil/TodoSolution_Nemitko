@@ -10,5 +10,6 @@
 		<Company>io.natk</Company>
 		<Description>Simple Todo core library (for practice)</Description>
 		<PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+		<RepositoryUrl>https://github.com/Lunto-Erfil/TodoSolution_Nemitko</RepositoryUrl>
 	</PropertyGroup>
 </Project>
